@@ -29,6 +29,28 @@
 }
 
 @media (max-width: 768px) {
+     #contact .row > .col {
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-bottom: 1rem;
+        }
+
+            /* Prevent long URLs from overflowing on mobile */
+            #contact a {
+                word-break: break-all;
+            }
+
+            /* About card spacing when stacked */
+            .about-card {
+                margin-bottom: 1.5rem;
+            }
+
+            /* Back-to-top: keep inside viewport edge */
+            #back-to-top {
+                bottom: 1rem;
+                right: 1rem;
+            }
+    
 
     #skills {
         padding: 40px 15px;
