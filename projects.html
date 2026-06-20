@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-body-secondary">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active px-lg-3" href="index.html">HOME</a>
+                    </li>
+                
+                    <li class="nav-item">
+                        <a class="nav-link px-lg-3" href="projects.html">PROJECTS</a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+<!-- HERO -->
+<section class="hero-projects">
+  <div class="container">
+    <h2>Things I've Built</h2>
+    <p>Full-stack apps, ML systems, and IoT experiments — crafted with curiosity and code.</p>
+    <a href="https://github.com/Sreethu1207" target="_blank" class="github-pill">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+      </svg>
+      github.com/Sreethu1207
+    </a>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="py-5">
+  <div class="container">
+
+    <div class="mb-4 scroll-reveal">
+      <p class="section-eyebrow">Featured Work</p>
+      <h2 class="section-title ">All Projects</h2>
+    </div>
+
+    <!-- Featured card -->
+    <div class="row mb-4">
+      <div class="col-12 scroll-reveal">
+        <div class="project-card featured card">
+          <div class="card-body">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                
+                <h3 class="text-warning">Home Service Worker Booking System</h3>
+                <p class="text-light">
+                  A production-grade web application built with Python and Django that connects
+                  homeowners with verified service professionals — plumbers, electricians, and cleaners.
+                  Features real-time booking, service browsing, and role-based dashboards.
+                </p>
+              </div>
+              <div class="col-lg-5">
+                <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px;">
+                  <p class="stack-label">Tech Stack</p>
+                  <div>
+                    <span class="tech-pill"> Python</span>
+                    <span class="tech-pill">Django</span>
+                    <span class="tech-pill"> HTML</span>
+                    <span class="tech-pill"> CSS</span>
+                    <span class="tech-pill"> JavaScript</span>
+                    <span class="tech-pill"> Bootstrap</span>
+                    <span class="tech-pill"> SQLite</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Two cards side by side -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-6 scroll-reveal">
+        <div class="project-card card h-100">
+          <div class="card-body">
+        
+           
+            <h3 class="text-warning">Travel Recommendation System</h3>
+            <p class="text-light">
+              A smart travel platform that uses machine learning to suggest destinations
+              tailored to the user's interests, budget, and travel style.
+            </p>
+            <hr class="card-divider">
+            <p class="stack-label">Tech Stack</p>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Flask</span>
+            <span class="tech-pill">Machine Learning</span>
+            <span class="tech-pill">Bootstrap</span>
+            <span class="tech-pill"> SQLite</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 scroll-reveal">
+        <div class="project-card card h-100">
+          <div class="card-body">
+           
+           
+            <h3 class="text-warning">Public Complaint Sorting System</h3>
+            <p class="text-light">
+              A web app that automatically classifies public complaints using a trained ML model
+              and routes them to the correct department — reducing manual triage.
+            </p>
+            <hr class="card-divider">
+            <p class="stack-label">Tech Stack</p>
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill"> Flask</span>
+            <span class="tech-pill"> Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IoT card -->
+    <div class="row mb-4">
+      <div class="col-12 scroll-reveal">
+        <div class="project-card card">
+          <div class="card-body">
+            <div class="row align-items-center g-4">
+              <div class="col-lg-7">
+                
+
+                <h3 class="text-warning">Automatic Plant Watering System</h3>
+                <p class="text-light mb-0">
+                  An Arduino-powered IoT system that reads soil moisture levels via a sensor
+                  and triggers automatic watering — keeping plants healthy without manual effort.
+                </p>
+              </div>
+              <div class="col-lg-5">
+                <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:20px;">
+                  <p class="stack-label">Tech Stack</p>
+                  <span class="tech-pill"> Arduino</span>
+                  <span class="tech-pill">C Programming</span>
+                  <span class="tech-pill"> IoT</span>
+                  <p class="mt-3 mb-0" style="font-size:0.78rem; color:rgba(255,255,255,0.4); line-height:1.6;">
+                    Uses moisture sensors, relay modules,Ultrasonic sensors <br>and a 9V water pump.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner scroll-reveal">
+      <h2>Want to see more?</h2>
+      <p>All source code lives on GitHub. Feel free to explore, fork, or reach out.</p>
+      <a href="https://github.com/Sreethu1207" target="_blank" class="btn-gold">
+        View on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer text-center">
+  <div class="container">
+    <p class="mb-3">Designed &amp; built by <a href="portfolio.html">Sreethu</a></p>
+    <div class="social-icons">
+      <a href="https://github.com/Sreethu1207" target="_blank" title="GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Scroll to top">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const btn = document.getElementById('back-to-top');
+  window.addEventListener('scroll', () => btn.classList.toggle('visible', window.scrollY > 300));
+  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

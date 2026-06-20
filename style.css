@@ -1,0 +1,362 @@
+.hero{
+    background-color:rgb(50, 73, 76);
+    text-align: center;
+}
+#skills {
+    padding: 60px 0;
+}
+
+.skill-card {
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+}
+
+.skill-card h4 {
+    color: #ffc107;
+    margin-bottom: 20px;
+}
+
+.skill-card ul {
+    padding-left: 20px;
+}
+
+.skill-card li {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+
+    #skills {
+        padding: 40px 15px;
+    }
+
+    .skill-card {
+        text-align: center;
+    }
+
+    .skill-card ul {
+        list-style-position: inside;
+        padding-left: 0;
+    }
+
+}
+.project-card{
+    background:rgb(50, 73, 76);
+    border:none;
+    border-radius:15px;
+         /* Card width on desktop */
+    transition:0.3s ease;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.project-card .card-body{
+    padding:30px;
+}
+
+.project-card h3{
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.project-card ul{
+    margin-bottom:0;
+}
+
+.project-card li{
+    margin-bottom:8px;
+}
+
+@media (max-width:768px){
+
+    .project-card{
+        max-width:100%;
+    }
+
+    .project-card .card-body{
+        padding:20px;
+    }
+
+    .project-card h3{
+        font-size:1.5rem;
+    }
+}
+.footer{
+    background:#0f172a;
+    padding:40px 0;
+    color:#fff;
+}
+
+.footer a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer a:hover{
+    color:#ffc107;
+}
+
+.social-icons a{
+    display:inline-block;
+    width:45px;
+    height:45px;
+    line-height:45px;
+    text-align:center;
+    border:1px solid #ffc107;
+    border-radius:50%;
+    margin:0 8px;
+    
+    font-size:20px;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#ffc107;
+    color:#000;
+}
+#back-to-top {
+  position: fixed;   /* stays on screen while user scrolls */
+  bottom: 2rem;
+  right: 2rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background:#ffc107 ;
+  border: 1px solid #ccc;
+  font-size: 20px;
+  cursor: pointer;
+
+  /* hidden by default */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.2s;
+  transform: translateY(8px);
+}
+
+#back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.scroll-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ── projects page additions ── */
+
+
+/* ── Hero (projects page override) ── */
+.hero-projects {
+    padding: 70px 0 50px;
+    text-align: center;
+    background: rgb(50, 73, 76);  
+}
+
+.hero-projects h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: #ffc107;
+    margin-bottom: 12px;
+}
+
+.hero-projects p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    max-width: 480px;
+    margin: 0 auto 28px;
+}
+
+/* GitHub link pill */
+.github-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: border-color 0.25s, background 0.25s, color 0.25s;
+}
+
+.github-pill:hover {
+    border-color: #ffc107;
+    background: rgba(255, 193, 7, 0.1);
+    color: #ffc107;
+}
+
+
+/* ── Project card enhancements (extends your .project-card) ── */
+.project-card {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Gold top accent bar that appears on hover */
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #ffc107, transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.project-card:hover::before {
+    opacity: 1;
+}
+
+.project-card:hover .project-icon {
+    background: rgba(255, 193, 7, 0.22);
+}
+
+
+/* Tech stack pills (replaces plain list) */
+.tech-pill {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 4px 11px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 3px 3px 0 0;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.project-card:hover .tech-pill {
+    border-color: rgba(255, 193, 7, 0.25);
+    color: #e0e0e0;
+}
+
+.stack-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.35);
+    margin-bottom: 10px;
+}
+
+.card-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin: 18px 0;
+}
+
+/* Featured card (first/highlighted project) */
+.project-card.featured {
+    border: 1px solid rgba(255, 193, 7, 0.3) !important;
+}
+
+.project-card.featured::before {
+    opacity: 1;
+}
+
+.featured-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #ffc107;
+    color: #0f172a;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* ── Section heading style ── */
+.section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #ffc107;
+    margin-bottom: 6px;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* ── CTA banner at bottom ── */
+.cta-banner {
+    padding: 48px 32px;
+    text-align: center;
+    margin: 20px 0 60px;
+}
+
+.cta-banner h2 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.cta-banner p {
+    color:#ffc107;
+    font-size: 0.9rem;
+    max-width: 380px;
+    margin: 0 auto 28px;
+}
+
+.btn-gold {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffc107;
+    color: #0f172a;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 13px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 193, 7, 0.35);
+    color: #0f172a;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .stats-bar {
+        gap: 8px;
+    }
+
+    .stat-num {
+        font-size: 1.4rem;
+    }
+
+    .hero-projects {
+        padding: 50px 0 36px;
+    }
+
+    .cta-banner {
+        padding: 32px 20px;
+    }
+}
